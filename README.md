@@ -22,5 +22,7 @@ Download page: https://nyxra-ai-shamii.web.app/download
 3. If Play Protect warns you, tap **More details → Install anyway**.
 4. Open Nyxra: the **Phone setup** screen shows the rest, with pictures.
 
+**"App not installed"?** An older Nyxra is still on the phone. Uninstall it, then install `Nyxra.apk` again.
+
 ## Check your download
 Each release lists the SHA-256 of its files in `SHA256SUMS.txt`.
