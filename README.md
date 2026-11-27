@@ -1,2 +1,26 @@
-# nyxra-downloads
-Download Nyxra, the voice assistant for Windows and Android (installers only)
+# Download Nyxra
+
+Nyxra is a voice assistant for Windows and Android. Talk to it in Urdu or English.
+This repository only holds the installers; download them from the links below.
+
+| | Download | Version |
+|---|---|---|
+| **Windows 10 / 11** | [Nyxra-Setup.exe](https://github.com/Brixel-Solutions/nyxra-downloads/releases/latest/download/Nyxra-Setup.exe) | 8.2.0 |
+| **Android 7+** | [Nyxra.apk](https://github.com/Brixel-Solutions/nyxra-downloads/releases/latest/download/Nyxra.apk) | 1.1.0 |
+
+Download page: https://nyxra-ai-shamii.web.app/download/
+
+## Windows
+1. Open `Nyxra-Setup.exe`.
+2. If Windows says **"Windows protected your PC"**, click **More info → Run anyway**. Nyxra is new and not yet signed with a paid certificate.
+3. Follow the setup. Nyxra opens by itself.
+4. Optional: **Settings → Account → Sign in with Google** to use the same account as your phone.
+
+## Android
+1. Download `Nyxra.apk` on your phone and open it.
+2. If asked, allow **Install unknown apps** for your browser.
+3. If Play Protect warns you, tap **More details → Install anyway**.
+4. Open Nyxra: the **Phone setup** screen shows the rest, with pictures.
+
+## Check your download
+Each release lists the SHA-256 of its files in `SHA256SUMS.txt`.
