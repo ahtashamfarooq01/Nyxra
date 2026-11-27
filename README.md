@@ -5,10 +5,10 @@ This repository only holds the installers; download them from the links below.
 
 | | Download | Version |
 |---|---|---|
-| **Windows 10 / 11** | [Nyxra-Setup.exe](https://github.com/Brixel-Solutions/nyxra-downloads/releases/latest/download/Nyxra-Setup.exe) | 8.2.0 |
-| **Android 7+** | [Nyxra.apk](https://github.com/Brixel-Solutions/nyxra-downloads/releases/latest/download/Nyxra.apk) | 1.1.0 |
+| **Windows 10 / 11** | [Nyxra-Setup.exe](https://github.com/ahtashamfarooq01/Nyxra/releases/latest/download/Nyxra-Setup.exe) | 8.2.0 |
+| **Android 7+** | [Nyxra.apk](https://github.com/ahtashamfarooq01/Nyxra/releases/latest/download/Nyxra.apk) | 1.1.0 |
 
-Download page: https://nyxra-ai-shamii.web.app/download/
+Download page: https://nyxra-ai-shamii.web.app/download
 
 ## Windows
 1. Open `Nyxra-Setup.exe`.
