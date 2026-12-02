@@ -6,7 +6,7 @@ This repository only holds the installers; download them from the links below.
 | | Download | Version |
 |---|---|---|
 | **Windows 10 / 11** | [Nyxra-Setup.exe](https://github.com/ahtashamfarooq01/Nyxra/releases/latest/download/Nyxra-Setup.exe) | 8.3.2 |
-| **Android 7+** | [Nyxra.apk](https://github.com/ahtashamfarooq01/Nyxra/releases/latest/download/Nyxra.apk) | 1.1.6 |
+| **Android 7+** | [Nyxra.apk](https://github.com/ahtashamfarooq01/Nyxra/releases/latest/download/Nyxra.apk) | 1.1.7 |
 
 Download page: https://nyxra-ai-shamii.web.app/download
 
