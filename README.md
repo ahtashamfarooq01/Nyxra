@@ -7,7 +7,7 @@ This repository only holds the installers; download them from the links below.
 |---|---|---|
 | **Windows 10 / 11** | [Nyxra-Setup.exe](https://github.com/ahtashamfarooq01/Nyxra/releases/latest/download/Nyxra-Setup.exe) | 8.3.4 |
 | **Android 7+** | [Nyxra.apk](https://github.com/ahtashamfarooq01/Nyxra/releases/download/android-v1.1.13/Nyxra.apk) | 1.1.13 |
-| **Chrome** | [Windows setup](https://github.com/ahtashamfarooq01/Nyxra/releases/download/chrome-v0.10.0/Nyxra-Chrome-Setup.exe) / [ZIP](https://github.com/ahtashamfarooq01/Nyxra/releases/download/chrome-v0.10.0/Nyxra-Chrome.zip) | 0.10.0 |
+| **Chrome** | [Windows setup](https://github.com/ahtashamfarooq01/Nyxra/releases/download/chrome-v0.10.1/Nyxra-Chrome-Setup.exe) / [ZIP](https://github.com/ahtashamfarooq01/Nyxra/releases/download/chrome-v0.10.1/Nyxra-Chrome.zip) | 0.10.1 |
 
 Download page: https://nyxra-ai-shamii.web.app/download
 
